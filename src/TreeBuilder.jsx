@@ -463,7 +463,7 @@ export default function App() {
             <span style={{ fontSize: 20 }}>🌳</span>
             <div>
               <div style={{ fontSize: 16 }}>JSON Tree Visualizer</div>
-              <div style={{ fontSize: 12, color: "rgba(255,255,255,0.6)" }}>React Flow · Dagre · Clean UI</div>
+              <div style={{ fontSize: 12, color: "rgba(255,255,255,0.6)" }}></div>
             </div>
           </div>
 
